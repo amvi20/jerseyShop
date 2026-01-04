@@ -1,0 +1,31 @@
+.product {
+  padding-top: 12px;
+  border: 1px solid lightgrey;
+  margin: 12px;
+  flex: 0 0 calc(33.333% - 36px);
+  cursor: pointer;
+  text-align: center;
+  border-radius: 20px 20px 0 0;
+}
+
+.product.selected {
+  border: 3px solid rgb(220, 75, 39);
+}
+
+.photo img {
+  max-width: 140px;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-size: 16px;
+  line-height: 15px;
+}
+
+.price {
+  font-weight: bold;
+  margin: 4px auto;
+}
